@@ -1,5 +1,5 @@
 # Jetorder
-Monorepo: `mobile/` (Flutter app) and `dashboard/` (Flutter Web, later).
+Monorepo: `mobile/` (Flutter app) and `dashboard/` (Flutter Web; scaffold + design tokens only for now).
 UI-only phase: no real APIs. Mock data + fake repositories with simulated delay.
 
 ## Read first
