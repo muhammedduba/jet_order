@@ -6,9 +6,7 @@ import 'package:material_ui/material_ui.dart';
 /// Shortcuts for reading the theme.
 extension ThemeContextExtension on BuildContext {
   /// Semantic app colors from the current theme.
-  AppColorsExtension get appColors =>
-      Theme.of(this).extension<AppColorsExtension>() ??
-      AppColorsExtension.light;
+  AppColorsExtension get appColors => Theme.of(this).extension<AppColorsExtension>() ?? AppColorsExtension.light;
 
   /// The current text theme.
   TextTheme get textTheme => Theme.of(this).textTheme;

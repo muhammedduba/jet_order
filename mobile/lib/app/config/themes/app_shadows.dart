@@ -7,22 +7,8 @@ import 'package:material_ui/material_ui.dart';
 /// Shadows from the Figma effect styles.
 abstract final class AppShadows {
   /// Figma effect style `Shadow`.
-  static List<BoxShadow> get card => [
-    BoxShadow(
-      color: AppColors.black.withValues(alpha: 0.1),
-      offset: const Offset(0, 4),
-      blurRadius: 10,
-      spreadRadius: 2,
-    ),
-  ];
+  static List<BoxShadow> get card => [BoxShadow(color: AppColors.black.withValues(alpha: 0.1), offset: const Offset(0, 4), blurRadius: 10, spreadRadius: 2)];
 
   /// Figma effect style `orange shadow`.
-  static List<BoxShadow> get orange => [
-    BoxShadow(
-      color: AppColors.orange.withValues(alpha: 0.1),
-      offset: const Offset(0, 4),
-      blurRadius: 10,
-      spreadRadius: 2,
-    ),
-  ];
+  static List<BoxShadow> get orange => [BoxShadow(color: AppColors.orange.withValues(alpha: 0.1), offset: const Offset(0, 4), blurRadius: 10, spreadRadius: 2)];
 }

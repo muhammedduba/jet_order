@@ -303,4 +303,177 @@ abstract final class AppAssets {
     logo,
     locationMarkerVector,
   ];
+
+  static const String _images = 'assets/images';
+
+  /// Vector `wordmark.svg`.
+  static const String wordmarkVector = '$_vectors/wordmark.svg';
+
+  /// Vector `pattern.svg`.
+  static const String patternVector = '$_vectors/pattern.svg';
+
+  /// Vector `ads.svg`.
+  static const String adsVector = '$_vectors/ads.svg';
+
+  /// Vector `ticket.svg`.
+  static const String ticketVector = '$_vectors/ticket.svg';
+
+  /// Image `adidas_logo.jpg`.
+  static const String adidasLogoImage = '$_images/adidas_logo.jpg';
+
+  /// Image `apple_logo.jpg`.
+  static const String appleLogoImage = '$_images/apple_logo.jpg';
+
+  /// Image `babka.jpg`.
+  static const String babkaImage = '$_images/babka.jpg';
+
+  /// Image `bakery_breads.jpg`.
+  static const String bakeryBreadsImage = '$_images/bakery_breads.jpg';
+
+  /// Image `blueberries.jpg`.
+  static const String blueberriesImage = '$_images/blueberries.jpg';
+
+  /// Image `bread_brown.jpg`.
+  static const String breadBrownImage = '$_images/bread_brown.jpg';
+
+  /// Image `bread_loaf.jpg`.
+  static const String breadLoafImage = '$_images/bread_loaf.jpg';
+
+  /// Image `bubble_tea.jpg`.
+  static const String bubbleTeaImage = '$_images/bubble_tea.jpg';
+
+  /// Image `burger_logo.jpg`.
+  static const String burgerLogoImage = '$_images/burger_logo.jpg';
+
+  /// Image `cereal.jpg`.
+  static const String cerealImage = '$_images/cereal.jpg';
+
+  /// Image `cheese_chechil.jpg`.
+  static const String cheeseChechilImage = '$_images/cheese_chechil.jpg';
+
+  /// Image `cheese_motal.jpg`.
+  static const String cheeseMotalImage = '$_images/cheese_motal.jpg';
+
+  /// Image `chinese_cover.jpg`.
+  static const String chineseCoverImage = '$_images/chinese_cover.jpg';
+
+  /// Image `chinese_logo.jpg`.
+  static const String chineseLogoImage = '$_images/chinese_logo.jpg';
+
+  /// Image `chrysanthemum_tea.jpg`.
+  static const String chrysanthemumTeaImage = '$_images/chrysanthemum_tea.jpg';
+
+  /// Image `coconut_milk.jpg`.
+  static const String coconutMilkImage = '$_images/coconut_milk.jpg';
+
+  /// Image `croissants.jpg`.
+  static const String croissantsImage = '$_images/croissants.jpg';
+
+  /// Image `donuts.jpg`.
+  static const String donutsImage = '$_images/donuts.jpg';
+
+  /// Image `drink_jiuniang.jpg`.
+  static const String drinkJiuniangImage = '$_images/drink_jiuniang.jpg';
+
+  /// Image `drink_jiuniang_rice.jpg`.
+  static const String drinkJiuniangRiceImage = '$_images/drink_jiuniang_rice.jpg';
+
+  /// Image `drink_melon_float.jpg`.
+  static const String drinkMelonFloatImage = '$_images/drink_melon_float.jpg';
+
+  /// Image `drink_melon_float_2.jpg`.
+  static const String drinkMelonFloat2Image = '$_images/drink_melon_float_2.jpg';
+
+  /// Image `drink_strawberry_limeade.jpg`.
+  static const String drinkStrawberryLimeadeImage = '$_images/drink_strawberry_limeade.jpg';
+
+  /// Image `fresh_logo.jpg`.
+  static const String freshLogoImage = '$_images/fresh_logo.jpg';
+
+  /// Image `frozen_chicken.jpg`.
+  static const String frozenChickenImage = '$_images/frozen_chicken.jpg';
+
+  /// Image `frozen_foods.jpg`.
+  static const String frozenFoodsImage = '$_images/frozen_foods.jpg';
+
+  /// Image `itech_logo.jpg`.
+  static const String itechLogoImage = '$_images/itech_logo.jpg';
+
+  /// Image `ketchup.jpg`.
+  static const String ketchupImage = '$_images/ketchup.jpg';
+
+  /// Image `kfc_logo.jpg`.
+  static const String kfcLogoImage = '$_images/kfc_logo.jpg';
+
+  /// Image `kfc_meal_1.jpg`.
+  static const String kfcMeal1Image = '$_images/kfc_meal_1.jpg';
+
+  /// Image `kfc_meal_2.jpg`.
+  static const String kfcMeal2Image = '$_images/kfc_meal_2.jpg';
+
+  /// Image `kfc_meal_3.jpg`.
+  static const String kfcMeal3Image = '$_images/kfc_meal_3.jpg';
+
+  /// Image `kfc_meal_4.jpg`.
+  static const String kfcMeal4Image = '$_images/kfc_meal_4.jpg';
+
+  /// Image `lobster.jpg`.
+  static const String lobsterImage = '$_images/lobster.jpg';
+
+  /// Image `macbook_pro_13.jpg`.
+  static const String macbookPro13Image = '$_images/macbook_pro_13.jpg';
+
+  /// Image `macbook_pro_m1.jpg`.
+  static const String macbookProM1Image = '$_images/macbook_pro_m1.jpg';
+
+  /// Image `map.jpg`.
+  static const String mapImage = '$_images/map.jpg';
+
+  /// Image `meat_board.jpg`.
+  static const String meatBoardImage = '$_images/meat_board.jpg';
+
+  /// Image `meat_burger_pack.jpg`.
+  static const String meatBurgerPackImage = '$_images/meat_burger_pack.jpg';
+
+  /// Image `meat_pack.jpg`.
+  static const String meatPackImage = '$_images/meat_pack.jpg';
+
+  /// Image `meat_steaks.jpg`.
+  static const String meatSteaksImage = '$_images/meat_steaks.jpg';
+
+  /// Image `mella_logo.jpg`.
+  static const String mellaLogoImage = '$_images/mella_logo.jpg';
+
+  /// Image `organic_cover.jpg`.
+  static const String organicCoverImage = '$_images/organic_cover.jpg';
+
+  /// Image `organic_logo.jpg`.
+  static const String organicLogoImage = '$_images/organic_logo.jpg';
+
+  /// Image `pasta.jpg`.
+  static const String pastaImage = '$_images/pasta.jpg';
+
+  /// Image `pearl_milk_tea.jpg`.
+  static const String pearlMilkTeaImage = '$_images/pearl_milk_tea.jpg';
+
+  /// Image `placeholder.jpg`.
+  static const String placeholderImage = '$_images/placeholder.jpg';
+
+  /// Image `soybean_milk.jpg`.
+  static const String soybeanMilkImage = '$_images/soybean_milk.jpg';
+
+  /// Image `strawberries.jpg`.
+  static const String strawberriesImage = '$_images/strawberries.jpg';
+
+  /// Image `street_food_logo.jpg`.
+  static const String streetFoodLogoImage = '$_images/street_food_logo.jpg';
+
+  /// Image `sub_chinese.jpg`.
+  static const String subChineseImage = '$_images/sub_chinese.jpg';
+
+  /// Image `sub_grill.jpg`.
+  static const String subGrillImage = '$_images/sub_grill.jpg';
+
+  /// Image `sub_sandwich.jpg`.
+  static const String subSandwichImage = '$_images/sub_sandwich.jpg';
 }

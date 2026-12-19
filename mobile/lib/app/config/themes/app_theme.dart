@@ -49,7 +49,10 @@ abstract final class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
-      scaffoldBackgroundColor: colors.background,
+      scaffoldBackgroundColor: colors.surface,
+      textButtonTheme: TextButtonThemeData(style: TextButton.styleFrom(foregroundColor: colors.onSurface)),
+      splashFactory: NoSplash.splashFactory,
+      highlightColor: Colors.transparent,
       textTheme: textTheme,
       fontFamily: textTheme.bodyMedium?.fontFamily,
       dividerColor: colors.outline,

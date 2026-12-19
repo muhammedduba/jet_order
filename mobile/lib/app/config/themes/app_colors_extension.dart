@@ -185,10 +185,7 @@ class AppColorsExtension extends ThemeExtension<AppColorsExtension> {
   }
 
   @override
-  AppColorsExtension lerp(
-    covariant ThemeExtension<AppColorsExtension>? other,
-    double t,
-  ) {
+  AppColorsExtension lerp(covariant ThemeExtension<AppColorsExtension>? other, double t) {
     if (other is! AppColorsExtension) return this;
     return AppColorsExtension(
       primary: Color.lerp(primary, other.primary, t)!,

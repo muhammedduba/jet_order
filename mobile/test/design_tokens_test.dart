@@ -33,10 +33,7 @@ void main() {
     expect(theme.colorScheme.secondary, AppColors.secondary);
     expect(theme.extension<AppColorsExtension>(), isNotNull);
     expect(theme.textTheme.bodyMedium?.fontFamily, AppAssets.bodyFontFamily);
-    expect(
-      theme.textTheme.displayLarge?.fontFamily,
-      AppAssets.headingFontFamily,
-    );
+    expect(theme.textTheme.displayLarge?.fontFamily, AppAssets.headingFontFamily);
   });
 
   testWidgets('every icon and vector parses', (tester) async {
