@@ -310,8 +310,7 @@ abstract final class AppAssets {
   static const String shopIcon = '$_icons/shop.svg';
 
   /// Figma `icon/hourglass_outline_fill`.
-  static const String hourglassOutlineFillIcon =
-      '$_icons/hourglass_outline_fill.svg';
+  static const String hourglassOutlineFillIcon = '$_icons/hourglass_outline_fill.svg';
 
   /// Figma `icon/img`.
   static const String img2Icon = '$_icons/img_2.svg';
@@ -357,6 +356,15 @@ abstract final class AppAssets {
 
   /// Figma `vector/variation`.
   static const String variationVector = '$_vectors/variation.svg';
+
+  /// Full JetOrder logo.
+  static const String fullLogoVector = '$_vectors/full_logo.svg';
+
+  /// Logo of the top bar.
+  static const String headerLogoVector = '$_vectors/header_logo.svg';
+
+  /// Brand color stripe on top of the header.
+  static const String brandBarVector = '$_vectors/brand_bar.svg';
 
   /// Figma `icon/reset`.
   static const String resetIcon = '$_icons/reset.svg';
@@ -519,9 +527,5 @@ abstract final class AppAssets {
   ];
 
   /// Every vector illustration, for previews and tests.
-  static const List<String> vectors = [
-    uploadImgVector,
-    fileVector,
-    variationVector,
-  ];
+  static const List<String> vectors = [uploadImgVector, fileVector, variationVector, fullLogoVector, headerLogoVector, brandBarVector];
 }

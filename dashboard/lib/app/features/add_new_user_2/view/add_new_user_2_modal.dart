@@ -1,0 +1,17 @@
+import 'package:jet_order_dashboard/app/config/figma/figma_screen_view.dart';
+import 'package:material_ui/material_ui.dart';
+
+/// Modal "Add new tax" from the dashboard Figma file.
+class AddNewUser2Modal extends StatelessWidget {
+  /// Creates the modal.
+  const AddNewUser2Modal({super.key});
+
+  /// Design file of this modal in `assets/screens`.
+  static const String slug = 'add_new_user_2';
+
+  /// Title shown in the browser tab.
+  static const String title = 'Add new tax';
+
+  @override
+  Widget build(BuildContext context) => const FigmaScreenView(slug: slug, modal: true);
+}

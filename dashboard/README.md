@@ -9,3 +9,15 @@ design tokens pulled from the Figma file "JetOrder Dashboard":
 - Token reference: `../design/dashboard/tokens.md`, icon list: `../design/dashboard/icons.md`
 
 Design size for flutter_screenutil: 1280×832 (Figma "Desktop" frame).
+
+## Screens
+
+Every frame of the dashboard Figma file is drawn from `assets/screens/<slug>.json`
+by `lib/app/config/figma` (canvas, live components, charts). Each screen has its
+own folder under `lib/app/features/<slug>/view`, pages open inside the sidebar
+shell and modals grow out of the button that opened them.
+
+- Run: `flutter run -d chrome`
+- Visual check: `flutter test test/preview --dart-define=PREVIEW=true --update-goldens`
+  (PNGs in `test/preview/out/`)
+- How the JSON files were made: `tool/figma_export/README.md`
